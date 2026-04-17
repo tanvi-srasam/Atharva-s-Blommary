@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Atharva's Bloomery</title>
+    <!-- Google Fonts for Bright & Crisp Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <!-- Background Elements -->
+    <div class="sunbeam-container"></div>
+    <div class="petal-layer"></div>
+    
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="hero-content">
+        <h1>Atharva's Bloomery</h1>
+        <p>Bask in the warmth of blooming, hand-wrapped magic.</p>
+        <button class="glow-button" id="scroll-to-builder">Craft a Bouquet</button>
+      </div>
+    </section>
+
+    <!-- Bouquet Creator Section -->
+    <section class="bouquet-creator" id="bouquet-builder">
+      <div class="glass-panel main-interface">
+        <div class="palette-sidebar">
+          <h2>Sunlit Palette</h2>
+          <p>Freshly picked blooms</p>
+          <div class="flower-grid">
+            <!-- Flower Items -->
+            <button class="flower-item" data-flower="sunflower">
+              <span class="watercolor-icon">🌻</span>
+              <span class="flower-name">Golden Sunflower</span>
+            </button>
+            <button class="flower-item" data-flower="tulip">
+              <span class="watercolor-icon">🌷</span>
+              <span class="flower-name">Spring Tulip</span>
+            </button>
+            <button class="flower-item" data-flower="lily">
+              <span class="watercolor-icon">🌸</span>
+              <span class="flower-name">Cherry Lily</span>
+            </button>
+            <button class="flower-item" data-flower="daisy">
+              <span class="watercolor-icon">🌼</span>
+              <span class="flower-name">Field Daisy</span>
+            </button>
+            <button class="flower-item" data-flower="hibiscus">
+              <span class="watercolor-icon">🌺</span>
+              <span class="flower-name">Tropical Hibiscus</span>
+            </button>
+          </div>
+        </div>
+        
+        <div class="build-area">
+          <div class="bouquet-container">
+            <!-- Flowers will be injected here by JS BEFORE the newspaper wrap, so they sit 'inside' -->
+            <div id="vase-container" class="flowers-wrapper"></div>
+            
+            <!-- Newspaper Cone overlaying the stems -->
+            <div class="newspaper-wrap">
+              <div class="wrap-front"></div>
+              <div class="wrap-back"></div>
+              <div class="wrap-text">Le Matin <br><span>Florès</span></div>
+              <div class="twine-tie"></div>
+            </div>
+            
+            <div class="vase-sparkle"></div>
+          </div>
+
+          <div class="controls">
+            <button class="glow-button outline" id="clear-vase">Start Over</button>
+            <button class="glow-button filled" id="bloom-bouquet">Sunburst Bloom</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
